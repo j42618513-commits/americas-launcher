@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>AmericasLauncher</AssemblyName>
+    <RootNamespace>AmericasLauncher</RootNamespace>
+    <Version>2.3.0</Version>
+    <ApplicationIcon>assets\americas-logo.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Data\runners.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <!-- Every release note is shown in Home > Release Notes. -->
+    <EmbeddedResource Include="..\..\release-notes\v*.md" LogicalName="relnotes/%(Filename)%(Extension)" />
+    <Resource Include="assets\logo.png" />
+    <Resource Include="assets\background.jpg" />
+    <Resource Include="assets\americas-logo.ico" />
+  </ItemGroup>
+
+</Project>
